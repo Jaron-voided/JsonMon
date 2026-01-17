@@ -1,0 +1,15 @@
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/JsonMon
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/JsonMon.deps.json
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/JsonMon.runtimeconfig.json
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/JsonMon.dll
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/JsonMon.pdb
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.GeneratedMSBuildEditorConfig.editorconfig
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.AssemblyInfoInputs.cache
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.AssemblyInfo.cs
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.csproj.CoreCompileInputs.cache
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.dll
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/refint/JsonMon.dll
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.pdb
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/JsonMon.genruntimeconfig.cache
+/home/zeref/CodeKentucky/JsonMon/JsonMon/obj/Debug/net8.0/ref/JsonMon.dll
+/home/zeref/CodeKentucky/JsonMon/JsonMon/bin/Debug/net8.0/singleMon.json
